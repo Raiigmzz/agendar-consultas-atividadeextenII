@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posto de Saúde - Agendamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Agendamento de Consultas</h1>
+
+    <label>Nome do paciente</label>
+    <input type="text" id="nome">
+
+    <label>Especialidade</label>
+    <select id="especialidade">
+        <option>Clínico Geral</option>
+        <option>Psiquiatria</option>
+        <option>Ginecologia</option>
+    </select>
+
+    <label>Data da consulta</label>
+    <input type="date" id="data">
+
+    <label>Horário da consulta</label>
+    <input type="time" id="horario">
+
+    <button onclick="agendarConsulta()">Agendar</button>
+    <button onclick="limparConsulta()">Limpar</button>
+
+    <p id="mensagem"></p>
+    <p id="lembrete"></p>
+
+    <hr>
+
+    <h2>Informações do Posto de Saúde</h2>
+
+    <p><strong>Endereço:</strong> Rua Vitória, Quadra 01, Lote 01 – Parque Araguari, Cidade Ocidental - GO</p>
+
+    <p><strong>Horários e Dias de Atendimento:</strong> Segunda a Sexta: 08h às 22h</p>
+
+    <p><strong>Serviços:</strong></p>
+    <ul>
+        <li>Consultas</li>
+        <li>Vacinas</li>
+        <li>Promoção da saúde</li>
+    </ul>
+
+    <p><strong>Campanha Atual:</strong> Junho Vermelho - Doação de sangue e conscientização.</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
